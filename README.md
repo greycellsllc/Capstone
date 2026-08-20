@@ -66,9 +66,12 @@ The Logistic Regression model classified 5 properties as a group of comparable p
 
 A renovations file for the 5 comp properties was created and run on the trained SVR model. The result produced a post-renovation value for each of the properties. 
 Additional columns were then created and added to the real_world_renovate.csv file represented as the rw_renovate DataFrame in the notebook as follows:
-a)post_val : post renovation property valuation
-b)rw_invest : $ amount of renovation investment
-c)ROI : ((post_val / (rw_invest + pre_val)) – 1.0) * 100
+
+a) post_val : post renovation property valuation
+
+b) rw_invest : $ amount of renovation investment
+
+c) ROI : ((post_val / (rw_invest + pre_val)) – 1.0) * 100
 
 A plotly bar plot displays the % ROI as calculated in the formula above. Of the 5 properties, 2 have predicted ROI in excess of the investment (109% and 103%), and 3 have ROI that range from 87% to 92% of the investment.
 
