@@ -73,9 +73,12 @@ b) rw_invest : $ amount of renovation investment
 
 c) ROI : ((post_val / (rw_invest + pre_val)) – 1.0) * 100
 
+The Comp Properties ROI Data are displayed in a table plot near the bottom of the notebook.
+
 A plotly bar plot displays the % ROI as calculated in the formula above. Of the 5 properties, 2 have predicted ROI in excess of the investment (109% and 103%), and 3 have ROI that range from 87% to 92% of the investment.
 
 Keep in mind each property was evaluated for one package of renovation items. The package of items can be altered and can therefore affect results. Getting to the right package of items is an iterative process.
+Given there are 18 features in the renovate_projects.csv dataset that can influence valuation there are 262,143 combinations of items/features that can be created. The number of features can be increased to consider additional items. This of course would change the number of possible combinations.
 
 Follow-ups:
 
